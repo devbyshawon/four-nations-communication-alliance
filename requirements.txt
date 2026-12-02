@@ -1,0 +1,5 @@
+# Four Nations Communication Alliance
+# Project platform: Cisco Packet Tracer
+#
+# No Python dependencies are required.
+# Open src/Four_Nations_Alliance_Final.pkt using Cisco Packet Tracer.
