@@ -2,15 +2,9 @@
 
 ## Project purpose
 
-The Four Nations Communication Alliance project demonstrates the design, implementation and verification of a multi-network communication environment using Cisco Packet Tracer.
-
-The network connects five national networks: Aeris, Terranova, Pyron, Tundra and Umbra. Each nation operates its own LAN, while interconnected routers and WAN links provide communication between the networks.
-
-The project focuses on IP addressing using Variable Length Subnet Masking (VLSM), dynamic and static routing, gateway redundancy using Hot Standby Router Protocol (HSRP), and the implementation of essential network services.
+The Four Nations Communication Alliance project demonstrates the design, implementation and verification of a multi-network communication environment using Cisco Packet Tracer. The network connects five national networks: Aeris, Terranova, Pyron, Tundra and Umbra. Each nation operates its own LAN, while interconnected routers and WAN links provide communication between the networks. The project focuses on IP addressing using Variable Length Subnet Masking (VLSM), dynamic and static routing, gateway redundancy using Hot Standby Router Protocol (HSRP), and the implementation of essential network services.
 
 ## Team contributions
-
-The project was completed by three team members as part of **CSE421 — Computer Networks** at **BRAC University**.
 
 | Team member | Primary responsibility |
 |---|---|
@@ -18,11 +12,9 @@ The project was completed by three team members as part of **CSE421 — Computer
 | Faiyaz Islam | DHCP and routing configuration |
 | MD. Shawon Hossain | Network services, technical report and diagrams |
 
-The responsibilities represent the primary assigned contributions and are not necessarily an exhaustive record of every individual task.
+The project was completed by three team members as part of **CSE421 — Computer Networks** at **BRAC University**. The responsibilities represent the primary assigned contributions and are not necessarily an exhaustive record of every individual task.
 
 ## Network overview
-
-The simulated environment contains five national LANs interconnected through eight point-to-point WAN or transit links.
 
 | Nation | LAN network | Subnet |
 |---|---|---|
@@ -32,9 +24,7 @@ The simulated environment contains five national LANs interconnected through eig
 | Tundra | `192.168.20.0` | `/23` |
 | Umbra | `192.168.22.0` | `/26` |
 
-The parent address block is `192.168.0.0/19`. Point-to-point connections use `/30` subnets.
-
-[View the network topology](figures/fig01-network-topology.png)
+The simulated environment contains five national LANs interconnected through eight point-to-point WAN or transit links. The parent address block is `192.168.0.0/19`. Point-to-point connections use `/30` subnets. [View the network topology](figures/fig01-network-topology.png)
 
 ## Implementation and configuration
 
@@ -52,13 +42,7 @@ The parent address block is `192.168.0.0/19`. Point-to-point connections use `/3
 
 ## Routing and redundancy
 
-The project uses RIPv2 and static routing to provide communication between national networks. RIPv2 is configured with automatic summarization disabled.
-
-Aeris uses a floating static route with administrative distance 25 as a backup to its preferred RIP route with administrative distance 20.
-
-Tundra uses two routers with HSRP group 1. Tundra-R1 has priority 110, while Tundra-R2 has priority 100. Both share the virtual gateway address `192.168.20.3`.
-
-The recorded failover tests verified the expected Active and Standby role changes when either router was unavailable.
+The project uses RIPv2 and static routing to provide communication between national networks. RIPv2 is configured with automatic summarization disabled. Aeris uses a floating static route with administrative distance 25 as a backup to its preferred RIP route with administrative distance 20. Tundra uses two routers with HSRP group 1. Tundra-R1 has priority 110, while Tundra-R2 has priority 100. Both share the virtual gateway address `192.168.20.3`. The recorded failover tests verified the expected Active and Standby role changes when either router was unavailable.
 
 ## Network services
 
@@ -73,14 +57,11 @@ The project includes the following services:
 | SMTP/POP3 | Pyron-Mail | `192.168.16.10` |
 | SMTP/POP3 | Terranova-Mail | `192.168.8.10` |
 
-DHCP relay is configured on Tundra-R1, Tundra-R2 and Umbra-Router to forward requests to the Terranova DHCP server.
-
-Aeris client addressing is documented separately because a dedicated DHCP server or confirmed DHCP lease was not established for that network.
+DHCP relay is configured on Tundra-R1, Tundra-R2 and Umbra-Router to forward requests to the Terranova DHCP server. Aeris client addressing is documented separately because a dedicated DHCP server or confirmed DHCP lease was not established for that network.
 
 ## Verification and results
 
 The network was verified through Packet Tracer acceptance tests, including:
-
 - Inter-nation communication using directional ICMP ping tests.
 - Routing failover and recovery in Aeris.
 - HSRP failover and recovery in Tundra.
@@ -104,6 +85,4 @@ All 20 recorded directional inter-nation ping tests succeeded. The complete test
 
 ## Limitations and future improvements
 
-The project is a Cisco Packet Tracer simulation rather than a deployment on physical networking equipment. Some DHCP pool configurations require further validation, particularly the additional `serverPool` on the Terranova DHCP server. Aeris client addressing should also be distinguished from confirmed DHCP lease allocation.
-
-Possible improvements include additional DHCP validation, expanded network security configurations, centralized monitoring and more detailed network documentation.
+The project is a Cisco Packet Tracer simulation rather than a deployment on physical networking equipment. Some DHCP pool configurations require further validation, particularly the additional `serverPool` on the Terranova DHCP server. Aeris client addressing should also be distinguished from confirmed DHCP lease allocation. Possible improvements include additional DHCP validation, expanded network security configurations, centralized monitoring and more detailed network documentation.

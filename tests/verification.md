@@ -2,19 +2,14 @@
 
 ## 1. Purpose
 
-This document records the verification activities performed on the Four Nations Communication Alliance network in Cisco Packet Tracer.
-
-The tests cover inter-nation connectivity, routing behavior, HSRP redundancy, network services, and configuration persistence.
+This document records the verification activities performed on the Four Nations Communication Alliance network in Cisco Packet Tracer. The verification tests cover inter-nation connectivity, routing behavior, HSRP redundancy, network services, and configuration persistence.
 
 **Test environment:** Cisco Packet Tracer  
-**Project:** Four Nations Communication Alliance  
 **Verification basis:** User-recorded Packet Tracer test results and supporting screenshots.
 
 ## 2. Inter-Nation Connectivity
 
-Communication between the five national networks was tested using ICMP ping.
-
-All ten unordered pairs were tested in both directions.
+Communication between the five national networks was tested using ICMP ping. All ten unordered pairs were tested in both directions.
 
 | Test category | Expected result | Observed result | Status |
 |---|---|---|---|
@@ -68,12 +63,10 @@ Eleven supporting screenshots are organized into four evidence folders.
 
 | Evidence folder | Screenshot references |
 |---|---|
-| Folder 1 | Evidence 01, Evidence 02, Evidence 03 |
-| Folder 2 | Evidence 04, Evidence 05, Evidence 06 |
-| Folder 3 | Evidence 07, Evidence 08 |
-| Folder 4 | Evidence 09, Evidence 10, Evidence 11 |
-
-Replace these references with the actual screenshot filenames when preparing the final repository.
+| routing | 01-aeris-routing-table.png, 02-aeris-routing-protocol.png, 03-terranova-routing-table.png |
+| redundancy |04-tundra-r1-hsrp.png, 05-tundra-r2-hsrp.png |
+| connectivity | 06-cross-nation-ping.png, 07-umbra-traceroute.png |
+| services | 08-dhcp-client-configuration.png, 09-dns-resolution.png, 10-http-web-access.png, 11-email-service.png |
 
 ## 8. Verification Summary
 
@@ -91,8 +84,6 @@ Replace these references with the actual screenshot filenames when preparing the
 
 ## 9. Testing Notes
 
-Some initial ping attempts experienced packet loss during ARP resolution or network convergence. Repeated tests achieved 4/4 responses. These initial losses were not treated as persistent connectivity failures.
-
-The results in this document reflect the recorded Packet Tracer tests supplied for the project. They should not be interpreted as fresh independent executions or as verification of every possible configuration state.
+Some initial ping attempts experienced packet loss during ARP resolution or network convergence. Repeated tests achieved 4/4 responses. These initial losses were not treated as persistent connectivity failures. The results in this document reflect the recorded Packet Tracer tests supplied for the project. They should not be interpreted as fresh independent executions or as verification of every possible configuration state.
 
 **Overall result:** The recorded acceptance tests passed for the tested network connectivity, routing, redundancy, services, and configuration persistence scenarios.

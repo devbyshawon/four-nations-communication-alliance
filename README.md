@@ -98,8 +98,7 @@ See [Network Verification](tests/verification.md) for the test details.
 | [Project Documentation](docs/project.md) | Project purpose, team contributions and network overview |
 | [Technical Report](docs/report.pdf) | Detailed project report |
 | [Project Tables](docs/project-tables.md) | Consolidated addressing, routing and service tables |
-| [Addressing Table](docs/addressing-table.md) | LAN and WAN addressing plan |
-| [Verification Results](tests/verification.md) | Recorded acceptance tests |
+| [Verification Results](tests/verification.md) | Recorded acceptance tests and LAN and WAN addressing plan |
 | [Examples](examples/README.md) | Router command and verification examples |
 
 ## Team

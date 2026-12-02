@@ -1,8 +1,6 @@
 # Configuration and Verification Examples
 
-This directory contains illustrative examples of router configuration and network verification commands used in the Four Nations Communication Alliance project.
-
-The actual exported router configurations are stored in `src/configs/`. The examples here are intended for explanation and reference.
+This directory contains illustrative examples of router configuration and network verification commands used in the Four Nations Communication Alliance project. The actual exported router configurations are stored in `src/configs/`. The examples here are intended for explanation and reference.
 
 ## 1. Router Configuration Examples
 
@@ -118,6 +116,6 @@ Display the startup configuration:
 show startup-config
 ```
 
-Exported configuration backups for the six project routers are available in `src/configs/`.
+Exported router configuration backups for the six project routers are available in `src/configs/`.
 
 **Note:** These are illustrative command examples. The actual project configurations and test results should be taken from the Packet Tracer project and its recorded evidence.
